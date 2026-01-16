@@ -1,0 +1,26 @@
+  <!-- Payment Page -->
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>News page</title>
+    <style>
+      h2{
+        color: purple;
+      }
+    </style>
+  </head>
+  <body>
+  <div id="payment" class="page">
+    <h1>Payment Details</h1>
+    <form onsubmit="event.preventDefault(); alert('Your order is been placed !');">
+      <input type="text" placeholder="Card Number"><br>
+      <input type="text" placeholder="Expiry Date"><br>
+      <input type="text" placeholder="CVV"><br>
+      <input type="text" placeholder="UPI" required><br>
+      <button type="submit">Pay Now</button>
+    </form>
+  </div>
+</body>
+</html>
